@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#b4232d" />
+    <title>UniCore - Hệ thống quản lý đào tạo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-mark">U</div>
+          <div class="brand-copy">
+            <strong>UniCore</strong>
+            <span>Education System</span>
+          </div>
+          <button class="icon-button sidebar-close" id="sidebarClose" aria-label="Đóng menu">×</button>
+        </div>
+
+        <div class="sidebar-label">HỆ THỐNG QUẢN LÝ</div>
+        <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính"></nav>
+
+        <div class="sidebar-footer">
+          <div class="support-card">
+            <div class="support-icon">?</div>
+            <div>
+              <strong>Cần hỗ trợ?</strong>
+              <span>Liên hệ phòng đào tạo</span>
+            </div>
+            <button aria-label="Mở hỗ trợ">↗</button>
+          </div>
+          <div class="sidebar-version">UniCore v2.4.0</div>
+        </div>
+      </aside>
+
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button class="icon-button menu-button" id="menuButton" aria-label="Mở menu">
+              <span></span><span></span><span></span>
+            </button>
+            <div class="search-box">
+              <span class="search-icon"></span>
+              <input id="globalSearch" type="search" placeholder="Tìm sinh viên, học phần, hồ sơ..." />
+              <kbd>⌘ K</kbd>
+            </div>
+          </div>
+          <div class="topbar-actions">
+            <button class="semester-pill">
+              <span class="status-dot"></span>
+              Học kỳ 2 · 2025–2026
+              <span class="chevron">⌄</span>
+            </button>
+            <button class="icon-button notification-button" aria-label="Thông báo">
+              <span class="bell-icon"></span>
+              <span class="notification-dot"></span>
+            </button>
+            <div class="user-profile">
+              <div class="avatar">NA</div>
+              <div class="user-copy">
+                <strong>Nguyễn Anh</strong>
+                <span>Quản trị viên</span>
+              </div>
+              <span class="chevron">⌄</span>
+            </div>
+          </div>
+        </header>
+
+        <section class="page-container" id="dashboardRoot"></section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <span class="toast-check">✓</span>
+      <span id="toastMessage"></span>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
